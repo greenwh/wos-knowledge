@@ -6,8 +6,8 @@ It is regenerated automatically by GitHub Actions on every push to main that tou
 Published at: `https://greenwh.github.io/wos-knowledge/MANIFEST.md`
 Source at: `https://raw.githubusercontent.com/greenwh/wos-knowledge/main/docs/public/MANIFEST.md`
 
-**Last updated:** 2026-11-15 22:17:40 UTC
-**Last commit:** `6a8b358`
+**Last updated:** 2026-12-19 00:44:34 UTC
+**Last commit:** `60d17e4`
 
 ## Deployed Pages
 
@@ -64,6 +64,7 @@ Source at: `https://raw.githubusercontent.com/greenwh/wos-knowledge/main/docs/pu
 - `/strategy/dawn-academy/resources` — resources.md
 - `/strategy/dawn-academy/trek-guide` — trek-guide.md
 - `/strategy/dawn-academy/tundra-trek-choices` — tundra-trek-choices.md
+- `/strategy/fc6` — fc6.md
 - `/strategy/fire-crystal` — fire-crystal.md
 - `/strategy/furnace` — furnace.md
 - `/strategy/gear/ascension-empowerment` — ascension-empowerment.md
@@ -159,6 +160,7 @@ Source at: `https://raw.githubusercontent.com/greenwh/wos-knowledge/main/docs/pu
             { text: 'Research (Technology)', link: '/strategy/research' },
             { text: 'Furnace 20→30', link: '/strategy/furnace' },
             { text: 'Fire Crystal (FC1→FC10)', link: '/strategy/fire-crystal' },
+            { text: 'FC6 Readiness', link: '/strategy/fc6' },
             { text: 'Crystal Laboratory', link: '/strategy/crystal-laboratory' },
             { text: 'Wish Station', link: '/strategy/wish-station' },
             { text: 'War Academy (T11)', link: '/strategy/war-academy' },
@@ -312,6 +314,8 @@ Source at: `https://raw.githubusercontent.com/greenwh/wos-knowledge/main/docs/pu
 ## Recent Deployment History
 
 ```
+60d17e4 FC6 Readiness page; Crazy Joe Gen 5 rewrite; FC cost and Super Refinement corrections; Furnace 20-30 table relabel; SvS FC6 items; Chief Gear/Charm tweaks
+160c538 chore: regenerate MANIFEST.md [skip manifest]
 6a8b358 Add Tundra Trek Choices page to Dawn Academy
 dfe2b3c chore: regenerate MANIFEST.md [skip manifest]
 420acfe Foundry Battle: exact building values from map; Central Transit Station is a single building
@@ -320,6 +324,4 @@ b0b5b99 Gen 5 update: Hector, Norah, Gwen hero pages; Gareth promoted to availab
 7d3db03 chore: regenerate MANIFEST.md [skip manifest]
 b68a17c Winter Siege: October 2026 rules — 5/6 Hearts, slower Morale decay, practical wall, third-event confirmations; Foundry Battle: add battlefield map
 41033b2 chore: regenerate MANIFEST.md [skip manifest]
-5ae144d Fix strategy hub Heroes section missing Gen 4 hero links (Ahmose, Reina, Lynn, Philly)
-d6a1672 chore: regenerate MANIFEST.md [skip manifest]
 ```
